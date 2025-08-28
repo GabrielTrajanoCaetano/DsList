@@ -1,8 +1,6 @@
 package com.gabrielbackend.dslist.entities;
 
-import jakarta.persistence.EmbeddedId;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 import java.util.Objects;
 
@@ -12,6 +10,7 @@ public class Belonging {
 
     @EmbeddedId
     private BelongingPk id = new BelongingPk();
+
 
     private Integer position;
 
@@ -23,6 +22,11 @@ public class Belonging {
         id.setGame(game);
         id.setGameList(list);
         this.position = position;
+    }
+
+    public Belonging(Game game, GameList list){
+        id.setGame(game);
+        id.setGameList(list);
     }
 
     public BelongingPk getId() {

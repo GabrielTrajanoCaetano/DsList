@@ -1,7 +1,6 @@
 package com.gabrielbackend.dslist.dto;
 
 import com.gabrielbackend.dslist.entities.Game;
-import jakarta.persistence.Column;
 import org.springframework.beans.BeanUtils;
 
 public class GameDto {
